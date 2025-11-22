@@ -1,0 +1,2622 @@
+{
+ "geoms": {
+ "geom1_tile_volcanoHeat": {
+ "geom": "rect",
+"classed": "geom1_tile_volcanoHeat",
+"aes": {
+ "x": "round_logFC",
+"y": "round_neg.log10.p",
+"fill": "log10(pixels)" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#BEBEBE",
+"size":        1 
+},
+"types": {
+ "fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom2_point_volcanoHeat": {
+ "geom": "point",
+"classed": "geom2_point_volcanoHeat",
+"aes": {
+ "x": "logFC",
+"y": "neg.log10.p",
+"showSelected1": "Cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#00FF00",
+"fill": "#00FF00",
+"chunk_vars": "Cluster",
+"showSelected": "Cluster",
+"help_showSelected": "Cluster" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"showSelected1": "factor",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [
+ "Cluster" 
+],
+"nest_order": [],
+"subset_order": [],
+"chunks": {
+ "23": 1,
+"77": 2,
+"468": 3,
+"12": 4,
+"121": 5,
+"117": 6,
+"15": 7,
+"488": 8,
+"20": 9,
+"132": 10,
+"99": 11,
+"96": 12,
+"429": 13,
+"5": 14,
+"38": 15,
+"11": 16,
+"10": 17,
+"169": 18,
+"336": 19,
+"338": 20,
+"539": 21,
+"8": 22,
+"294": 23,
+"486": 24,
+"387": 25,
+"608": 26,
+"449": 27,
+"209": 28,
+"295": 29,
+"51": 30,
+"48": 31,
+"143": 32,
+"167": 33,
+"529": 34,
+"314": 35,
+"233": 36,
+"595": 37,
+"113": 38,
+"259": 39,
+"556": 40,
+"232": 41,
+"406": 42,
+"242": 43,
+"517": 44,
+"344": 45,
+"65": 46,
+"487": 47,
+"580": 48,
+"568": 49,
+"40": 50,
+"452": 51,
+"493": 52,
+"158": 53,
+"75": 54,
+"144": 55,
+"369": 56,
+"162": 57,
+"16": 58,
+"171": 59,
+"53": 60,
+"85": 61,
+"265": 62,
+"534": 63,
+"31": 64,
+"438": 65,
+"315": 66,
+"548": 67,
+"213": 68,
+"328": 69,
+"271": 70,
+"196": 71,
+"473": 72,
+"74": 73,
+"502": 74,
+"109": 75,
+"356": 76,
+"394": 77,
+"618": 78,
+"126": 79,
+"4": 80,
+"321": 81,
+"49": 82,
+"32": 83,
+"50": 84,
+"9": 85,
+"375": 86,
+"426": 87,
+"276": 88,
+"64": 89,
+"389": 90,
+"308": 91,
+"192": 92,
+"92": 93,
+"275": 94,
+"87": 95,
+"585": 96,
+"1": 97,
+"173": 98,
+"285": 99,
+"421": 100,
+"340": 101,
+"588": 102,
+"589": 103,
+"455": 104,
+"329": 105,
+"520": 106,
+"374": 107,
+"508": 108,
+"398": 109,
+"200": 110,
+"18": 111,
+"154": 112,
+"159": 113,
+"76": 114,
+"218": 115,
+"272": 116,
+"461": 117,
+"453": 118,
+"274": 119,
+"256": 120,
+"500": 121,
+"566": 122,
+"354": 123,
+"292": 124,
+"108": 125,
+"498": 126,
+"607": 127,
+"341": 128,
+"549": 129,
+"402": 130,
+"484": 131,
+"518": 132,
+"182": 133,
+"225": 134,
+"540": 135,
+"179": 136,
+"194": 137,
+"591": 138,
+"478": 139,
+"592": 140,
+"164": 141,
+"254": 142,
+"417": 143,
+"206": 144,
+"609": 145,
+"103": 146,
+"24": 147,
+"106": 148,
+"450": 149,
+"251": 150,
+"443": 151,
+"153": 152,
+"501": 153,
+"250": 154,
+"35": 155,
+"525": 156,
+"89": 157,
+"156": 158,
+"325": 159,
+"52": 160,
+"578": 161,
+"532": 162,
+"283": 163,
+"419": 164,
+"579": 165,
+"104": 166,
+"390": 167,
+"207": 168,
+"605": 169,
+"418": 170,
+"382": 171,
+"621": 172,
+"454": 173,
+"330": 174,
+"384": 175,
+"100": 176,
+"391": 177,
+"324": 178,
+"476": 179,
+"571": 180,
+"435": 181,
+"451": 182,
+"203": 183,
+"323": 184,
+"477": 185,
+"70": 186,
+"197": 187,
+"249": 188,
+"95": 189,
+"366": 190,
+"522": 191,
+"480": 192,
+"380": 193,
+"515": 194,
+"67": 195,
+"404": 196,
+"204": 197,
+"334": 198,
+"362": 199,
+"145": 200,
+"542": 201,
+"353": 202,
+"408": 203,
+"160": 204,
+"410": 205,
+"230": 206,
+"151": 207,
+"178": 208,
+"101": 209,
+"39": 210,
+"510": 211,
+"168": 212,
+"56": 213,
+"339": 214,
+"286": 215,
+"535": 216,
+"177": 217,
+"567": 218,
+"118": 219,
+"305": 220,
+"163": 221,
+"359": 222,
+"422": 223,
+"442": 224,
+"26": 225,
+"307": 226,
+"120": 227,
+"536": 228,
+"519": 229,
+"300": 230,
+"19": 231,
+"327": 232,
+"140": 233,
+"221": 234,
+"367": 235,
+"122": 236,
+"269": 237,
+"439": 238,
+"531": 239,
+"304": 240,
+"6": 241,
+"386": 242,
+"134": 243,
+"550": 244,
+"214": 245,
+"604": 246,
+"573": 247,
+"219": 248,
+"333": 249,
+"41": 250,
+"17": 251,
+"55": 252,
+"33": 253,
+"223": 254,
+"184": 255,
+"220": 256,
+"331": 257,
+"395": 258,
+"619": 259,
+"516": 260,
+"298": 261,
+"586": 262,
+"472": 263,
+"342": 264,
+"533": 265,
+"411": 266,
+"436": 267,
+"43": 268,
+"98": 269,
+"614": 270,
+"437": 271,
+"469": 272,
+"440": 273,
+"228": 274,
+"365": 275,
+"195": 276,
+"565": 277,
+"208": 278,
+"466": 279,
+"432": 280,
+"494": 281,
+"346": 282,
+"172": 283,
+"377": 284,
+"420": 285,
+"465": 286,
+"413": 287,
+"22": 288,
+"505": 289,
+"205": 290,
+"312": 291,
+"434": 292,
+"289": 293,
+"620": 294,
+"258": 295,
+"135": 296,
+"350": 297,
+"119": 298,
+"234": 299,
+"44": 300,
+"459": 301,
+"21": 302,
+"361": 303,
+"577": 304,
+"507": 305,
+"616": 306,
+"523": 307,
+"485": 308,
+"14": 309,
+"25": 310,
+"506": 311,
+"148": 312,
+"191": 313,
+"202": 314,
+"107": 315,
+"615": 316,
+"253": 317,
+"72": 318,
+"552": 319,
+"238": 320,
+"460": 321,
+"61": 322,
+"514": 323,
+"260": 324,
+"141": 325,
+"499": 326,
+"574": 327,
+"504": 328,
+"157": 329,
+"91": 330,
+"371": 331,
+"551": 332,
+"90": 333,
+"174": 334,
+"58": 335,
+"187": 336,
+"313": 337,
+"147": 338,
+"263": 339,
+"543": 340,
+"372": 341,
+"576": 342,
+"212": 343,
+"456": 344,
+"544": 345,
+"570": 346,
+"139": 347,
+"393": 348,
+"424": 349,
+"373": 350,
+"216": 351,
+"447": 352,
+"236": 353,
+"94": 354,
+"301": 355,
+"297": 356,
+"572": 357,
+"142": 358,
+"337": 359,
+"45": 360,
+"240": 361,
+"137": 362,
+"211": 363,
+"569": 364,
+"296": 365,
+"491": 366,
+"463": 367,
+"299": 368,
+"612": 369,
+"60": 370,
+"606": 371,
+"281": 372,
+"239": 373,
+"59": 374,
+"161": 375,
+"445": 376,
+"479": 377,
+"273": 378,
+"541": 379,
+"559": 380,
+"133": 381,
+"335": 382,
+"97": 383,
+"467": 384,
+"183": 385,
+"352": 386,
+"181": 387,
+"617": 388,
+"267": 389,
+"370": 390,
+"521": 391,
+"581": 392,
+"237": 393,
+"28": 394,
+"547": 395,
+"293": 396,
+"130": 397,
+"495": 398,
+"378": 399,
+"489": 400,
+"241": 401,
+"385": 402,
+"231": 403,
+"457": 404,
+"594": 405,
+"564": 406,
+"2": 407,
+"546": 408,
+"409": 409,
+"481": 410,
+"401": 411,
+"444": 412,
+"73": 413,
+"36": 414,
+"37": 415,
+"155": 416,
+"412": 417,
+"57": 418,
+"264": 419,
+"47": 420,
+"407": 421,
+"69": 422,
+"83": 423,
+"433": 424,
+"316": 425,
+"244": 426,
+"243": 427,
+"245": 428,
+"222": 429,
+"105": 430,
+"270": 431,
+"224": 432,
+"355": 433,
+"414": 434,
+"124": 435,
+"193": 436,
+"425": 437,
+"317": 438,
+"180": 439,
+"474": 440,
+"403": 441,
+"441": 442,
+"483": 443,
+"368": 444,
+"560": 445,
+"287": 446,
+"149": 447,
+"170": 448,
+"470": 449,
+"357": 450,
+"538": 451,
+"348": 452,
+"326": 453,
+"509": 454,
+"427": 455,
+"279": 456,
+"611": 457,
+"284": 458,
+"602": 459,
+"462": 460,
+"282": 461,
+"593": 462,
+"513": 463,
+"319": 464,
+"246": 465,
+"599": 466,
+"524": 467,
+"332": 468,
+"27": 469,
+"430": 470,
+"423": 471,
+"176": 472,
+"582": 473,
+"318": 474,
+"364": 475,
+"554": 476,
+"428": 477,
+"226": 478,
+"7": 479,
+"601": 480,
+"537": 481,
+"198": 482,
+"496": 483,
+"201": 484,
+"112": 485,
+"278": 486,
+"490": 487,
+"396": 488,
+"583": 489,
+"116": 490,
+"613": 491,
+"82": 492,
+"146": 493,
+"526": 494,
+"527": 495,
+"555": 496,
+"255": 497,
+"30": 498,
+"165": 499,
+"497": 500,
+"210": 501,
+"290": 502,
+"291": 503,
+"610": 504,
+"575": 505,
+"166": 506,
+"247": 507,
+"596": 508,
+"562": 509,
+"280": 510,
+"471": 511,
+"150": 512,
+"492": 513,
+"545": 514,
+"563": 515,
+"458": 516,
+"400": 517,
+"405": 518,
+"600": 519,
+"557": 520,
+"188": 521,
+"558": 522,
+"66": 523,
+"84": 524,
+"257": 525,
+"347": 526,
+"511": 527,
+"584": 528,
+"115": 529,
+"530": 530,
+"152": 531,
+"114": 532,
+"248": 533,
+"262": 534,
+"561": 535,
+"268": 536,
+"448": 537,
+"587": 538,
+"190": 539,
+"235": 540,
+"261": 541,
+"415": 542,
+"229": 543,
+"379": 544,
+"266": 545,
+"399": 546,
+"358": 547,
+"81": 548,
+"68": 549,
+"34": 550,
+"309": 551,
+"475": 552,
+"93": 553,
+"503": 554,
+"54": 555,
+"512": 556,
+"185": 557,
+"363": 558,
+"277": 559,
+"215": 560,
+"217": 561,
+"381": 562,
+"392": 563,
+"388": 564,
+"351": 565,
+"322": 566,
+"528": 567,
+"129": 568,
+"343": 569,
+"345": 570,
+"175": 571,
+"446": 572,
+"360": 573,
+"186": 574,
+"227": 575,
+"111": 576,
+"136": 577,
+"71": 578,
+"482": 579,
+"3": 580,
+"189": 581,
+"128": 582,
+"302": 583,
+"349": 584,
+"310": 585,
+"138": 586,
+"131": 587,
+"102": 588,
+"62": 589,
+"79": 590,
+"78": 591,
+"63": 592,
+"127": 593,
+"383": 594,
+"252": 595,
+"110": 596,
+"42": 597,
+"598": 598,
+"86": 599,
+"29": 600,
+"311": 601,
+"306": 602,
+"597": 603,
+"464": 604,
+"603": 605,
+"80": 606,
+"320": 607,
+"397": 608,
+"431": 609,
+"123": 610,
+"46": 611,
+"590": 612,
+"376": 613,
+"13": 614,
+"199": 615,
+"288": 616,
+"416": 617,
+"303": 618,
+"88": 619,
+"125": 620,
+"553": 621 
+},
+"total": 621 
+},
+"geom3_tile_volcanoHeat": {
+ "geom": "rect",
+"classed": "geom3_tile_volcanoHeat",
+"aes": {
+ "x": "round_logFC",
+"y": "round_neg.log10.p",
+"clickSelects": "volcano_bin" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "transparent",
+"clickSelects": "volcano_bin",
+"help_clickSelects": "volcano_bin" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom4_polygon_genomeZoom": {
+ "geom": "polygon",
+"classed": "geom4_polygon_genomeZoom",
+"aes": {
+ "x": "rel_corner_x",
+"y": "rel_corner_y",
+"fill": "TPRate",
+"group": "rel_regions",
+"clickSelects": "Cluster",
+"showSelected1": "round_regions" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"alpha":        1,
+"colour": "#BEBEBE",
+"clickSelects": "Cluster",
+"alpha_off":        1,
+"showSelected": "round_regions",
+"help_clickSelects": "Cluster",
+"help_showSelected": "round_regions" 
+},
+"types": {
+ "fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"group": "character",
+"clickSelects": "factor",
+"showSelected1": "character",
+"PANEL": "integer" 
+},
+"chunk_order": [
+ "round_regions" 
+],
+"nest_order": [
+ "group" 
+],
+"subset_order": [],
+"columns": {
+ "common": [
+ "group",
+"x",
+"y" 
+] 
+},
+"chunks": {
+ "5200,50": 1,
+"5250,100": 2,
+"5250,50": 3,
+"5300,100": 4,
+"5300,150": 5,
+"5300,50": 6,
+"5350,100": 7,
+"5350,150": 8,
+"5350,200": 9,
+"5350,50": 10,
+"5400,100": 11,
+"5400,150": 12,
+"5400,50": 13,
+"5450,100": 14,
+"5450,50": 15,
+"5500,50": 16,
+"5150,0": 17,
+"5200,0": 18,
+"5250,0": 19,
+"5300,0": 20,
+"5350,0": 21,
+"5400,0": 22,
+"5450,0": 23,
+"5500,0": 24,
+"5550,0": 25,
+"5400,200": 26,
+"5500,100": 27,
+"5450,150": 28,
+"5550,50": 29,
+"5600,0": 30 
+},
+"total": 30 
+},
+"geom5_rect_genomeZoom": {
+ "geom": "rect",
+"classed": "geom5_rect_genomeZoom",
+"aes": {
+ "xmin": "min_x",
+"xmax": "max_x",
+"ymin": "-nb_peaks",
+"ymax": "0",
+"showSelected1": "round_regions" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "#999999",
+"colour": "#000000",
+"alpha":      0.4,
+"showSelected": "round_regions",
+"help_showSelected": "round_regions" 
+},
+"types": {
+ "xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom6_path_genomeZoom": {
+ "geom": "path",
+"classed": "geom6_path_genomeZoom",
+"aes": {
+ "x": "rel_region_x",
+"y": "rel_region_y",
+"group": "paste(Cluster, id)",
+"clickSelects": "Cluster",
+"showSelected1": "round_regions" 
+},
+"params": {
+ "lineend": "butt",
+"linejoin": "round",
+"linemitre":        1,
+"na.rm": false,
+"na.rm": false,
+"colour": "#00FF00",
+"alpha":        1,
+"alpha_off":      0.2,
+"clickSelects": "Cluster",
+"showSelected": "round_regions",
+"help_clickSelects": "Cluster",
+"help_showSelected": "round_regions" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"group": "character",
+"clickSelects": "factor",
+"showSelected1": "character",
+"PANEL": "integer" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1",
+"group" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom7_text_genomeZoom": {
+ "geom": "text",
+"classed": "geom7_text_genomeZoom",
+"aes": {
+ "x": "rel_x",
+"y": "rel_y",
+"label": "label",
+"group": "1",
+"showSelected1": "Cluster",
+"showSelected2": "round_regions" 
+},
+"params": {
+ "parse": false,
+"check_overlap": false,
+"na.rm": false,
+"na.rm": false,
+"size":       20,
+"chunk_vars": "round_regions",
+"showSelected": [ "Cluster", "round_regions" ],
+"help_showSelected": [ "Cluster", "round_regions" ] 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"label": "character",
+"group": "character",
+"showSelected1": "factor",
+"showSelected2": "character",
+"PANEL": "integer" 
+},
+"chunk_order": [
+ "round_regions" 
+],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"columns": {
+ "common": [
+ "group",
+"x",
+"y" 
+] 
+},
+"chunks": {
+ "5150,0": 1,
+"5200,0": 2,
+"5200,50": 3,
+"5250,0": 4,
+"5250,100": 5,
+"5250,50": 6,
+"5300,0": 7,
+"5300,100": 8,
+"5300,150": 9,
+"5300,50": 10,
+"5350,0": 11,
+"5350,100": 12,
+"5350,150": 13,
+"5350,200": 14,
+"5350,50": 15,
+"5400,0": 16,
+"5400,100": 17,
+"5400,150": 18,
+"5400,200": 19,
+"5400,50": 20,
+"5450,0": 21,
+"5450,100": 22,
+"5450,150": 23,
+"5450,50": 24,
+"5500,0": 25,
+"5500,100": 26,
+"5500,50": 27,
+"5550,0": 28,
+"5550,50": 29,
+"5600,0": 30 
+},
+"total": 30 
+},
+"geom8_tile_clusterHeat": {
+ "geom": "rect",
+"classed": "geom8_tile_clusterHeat",
+"aes": {
+ "x": "round.log10.pixels",
+"y": "round.log2.tiles",
+"fill": "log10(clusters)" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#BEBEBE" 
+},
+"types": {
+ "fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom9_point_clusterHeat": {
+ "geom": "point",
+"classed": "geom9_point_clusterHeat",
+"aes": {
+ "x": "log10.pixels",
+"y": "log2.tiles",
+"showSelected1": "Cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#000000",
+"fill": "#00FF00",
+"showSelected": "Cluster",
+"help_showSelected": "Cluster" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"showSelected1": "factor",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom10_tile_clusterHeat": {
+ "geom": "rect",
+"classed": "geom10_tile_clusterHeat",
+"aes": {
+ "x": "round.log10.pixels",
+"y": "round.log2.tiles",
+"clickSelects": "size_bin" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "transparent",
+"colour": "#000000",
+"clickSelects": "size_bin",
+"help_clickSelects": "size_bin" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom11_point_volcanoZoom": {
+ "geom": "point",
+"classed": "geom11_point_volcanoZoom",
+"aes": {
+ "x": "relative_logFC",
+"y": "relative_neg.log10.p",
+"clickSelects": "Cluster",
+"showSelected1": "volcano_bin" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"fill": "#FFFFFF",
+"colour": "#00FF00",
+"showSelected": "volcano_bin",
+"chunk_vars": "volcano_bin",
+"colour_off": "#000000",
+"clickSelects": "Cluster",
+"help_showSelected": "volcano_bin",
+"help_clickSelects": "Cluster" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"clickSelects": "factor",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [
+ "volcano_bin" 
+],
+"nest_order": [],
+"subset_order": [],
+"chunks": {
+ "logFC=0 -log10(p)=0": 1,
+"logFC=0.25 -log10(p)=0": 2,
+"logFC=0.75 -log10(p)=5": 3,
+"logFC=0.5 -log10(p)=5": 4,
+"logFC=0.5 -log10(p)=0": 5,
+"logFC=-0.25 -log10(p)=0": 6,
+"logFC=-0.5 -log10(p)=0": 7,
+"logFC=-1.25 -log10(p)=0": 8,
+"logFC=-0.75 -log10(p)=0": 9,
+"logFC=0.75 -log10(p)=0": 10,
+"logFC=-1 -log10(p)=0": 11,
+"logFC=-1.5 -log10(p)=0": 12,
+"logFC=1 -log10(p)=0": 13,
+"logFC=-2 -log10(p)=0": 14,
+"logFC=1.25 -log10(p)=0": 15,
+"logFC=1.5 -log10(p)=0": 16,
+"logFC=1.75 -log10(p)=0": 17,
+"logFC=-2.5 -log10(p)=0": 18,
+"logFC=-1.75 -log10(p)=0": 19,
+"logFC=2.75 -log10(p)=0": 20,
+"logFC=-3 -log10(p)=0": 21,
+"logFC=-3.5 -log10(p)=0": 22,
+"logFC=2 -log10(p)=0": 23,
+"logFC=-0.5 -log10(p)=5": 24,
+"logFC=-2.75 -log10(p)=0": 25,
+"logFC=-3.75 -log10(p)=0": 26,
+"logFC=4 -log10(p)=0": 27,
+"logFC=-2.25 -log10(p)=0": 28,
+"logFC=3.25 -log10(p)=0": 29,
+"logFC=-0.75 -log10(p)=5": 30,
+"logFC=1.75 -log10(p)=5": 31,
+"logFC=3.5 -log10(p)=0": 32,
+"logFC=1.5 -log10(p)=5": 33,
+"logFC=-3.5 -log10(p)=5": 34,
+"logFC=-4 -log10(p)=0": 35,
+"logFC=-4.75 -log10(p)=5": 36,
+"logFC=3.75 -log10(p)=0": 37,
+"logFC=2.25 -log10(p)=0": 38,
+"logFC=2.5 -log10(p)=0": 39,
+"logFC=-2 -log10(p)=5": 40,
+"logFC=4.75 -log10(p)=5": 41,
+"logFC=-1 -log10(p)=5": 42,
+"logFC=-1.25 -log10(p)=5": 43,
+"logFC=4.5 -log10(p)=5": 44,
+"logFC=-0.25 -log10(p)=5": 45,
+"logFC=4.25 -log10(p)=0": 46,
+"logFC=-1.5 -log10(p)=5": 47,
+"logFC=-1.75 -log10(p)=5": 48,
+"logFC=-2.25 -log10(p)=5": 49,
+"logFC=-2.75 -log10(p)=5": 50,
+"logFC=3 -log10(p)=5": 51,
+"logFC=-4.25 -log10(p)=0": 52,
+"logFC=3 -log10(p)=0": 53,
+"logFC=-1 -log10(p)=10": 54,
+"logFC=1 -log10(p)=5": 55,
+"logFC=3.75 -log10(p)=5": 56,
+"logFC=1.25 -log10(p)=5": 57,
+"logFC=2 -log10(p)=5": 58,
+"logFC=0.25 -log10(p)=5": 59,
+"logFC=-4.5 -log10(p)=0": 60,
+"logFC=-5 -log10(p)=5": 61,
+"logFC=-0.75 -log10(p)=10": 62,
+"logFC=-3.25 -log10(p)=5": 63,
+"logFC=-1.25 -log10(p)=15": 64,
+"logFC=2.5 -log10(p)=5": 65,
+"logFC=3.25 -log10(p)=5": 66,
+"logFC=2.75 -log10(p)=5": 67,
+"logFC=0.75 -log10(p)=10": 68,
+"logFC=2.25 -log10(p)=5": 69,
+"logFC=-1.25 -log10(p)=10": 70,
+"logFC=-1.5 -log10(p)=10": 71,
+"logFC=1 -log10(p)=10": 72,
+"logFC=1.25 -log10(p)=10": 73,
+"logFC=1 -log10(p)=15": 74,
+"logFC=-2.5 -log10(p)=5": 75,
+"logFC=4.5 -log10(p)=0": 76,
+"logFC=-4.5 -log10(p)=5": 77,
+"logFC=0.5 -log10(p)=10": 78,
+"logFC=-1 -log10(p)=15": 79,
+"logFC=-3 -log10(p)=5": 80,
+"logFC=1 -log10(p)=20": 81,
+"logFC=-0.5 -log10(p)=10": 82 
+},
+"total": 82 
+},
+"geom12_point_clusterZoom": {
+ "geom": "point",
+"classed": "geom12_point_clusterZoom",
+"aes": {
+ "x": "rel.log10.pixels",
+"y": "rel_row",
+"clickSelects": "Cluster",
+"showSelected1": "size_bin" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"size":        4,
+"fill": "#FFFFFF",
+"colour": "#00FF00",
+"colour_off": "#000000",
+"showSelected": "size_bin",
+"clickSelects": "Cluster",
+"help_showSelected": "size_bin",
+"help_clickSelects": "Cluster" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"clickSelects": "factor",
+"showSelected1": "character",
+"PANEL": "integer",
+"group": "character" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom13_tile_genomeSummary": {
+ "geom": "rect",
+"classed": "geom13_tile_genomeSummary",
+"aes": {
+ "x": "x",
+"y": "y",
+"fill": "mean.logFC" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "transparent" 
+},
+"types": {
+ "fill": "rgb",
+"x": "numeric",
+"y": "numeric",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+},
+"geom14_point_genomeSummary": {
+ "geom": "point",
+"classed": "geom14_point_genomeSummary",
+"aes": {
+ "x": "round_region_x - off_list$x",
+"y": "round_region_y - off_list$y",
+"group": "round_regions",
+"showSelected1": "Cluster" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"colour": "#000000",
+"fill": "#00FF00",
+"showSelected": "Cluster",
+"help_showSelected": "Cluster" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"group": "character",
+"showSelected1": "factor",
+"PANEL": "integer" 
+},
+"chunk_order": [],
+"nest_order": [
+ "showSelected1" 
+],
+"subset_order": [
+ "showSelected1" 
+],
+"chunks": 1,
+"total": 1 
+},
+"geom15_tile_genomeSummary": {
+ "geom": "rect",
+"classed": "geom15_tile_genomeSummary",
+"aes": {
+ "x": "x",
+"y": "y",
+"clickSelects": "round_regions" 
+},
+"params": {
+ "na.rm": false,
+"na.rm": false,
+"fill": "transparent",
+"colour": "#000000",
+"clickSelects": "round_regions",
+"help_clickSelects": "round_regions" 
+},
+"types": {
+ "x": "numeric",
+"y": "numeric",
+"clickSelects": "character",
+"PANEL": "integer",
+"group": "character",
+"xmin": "numeric",
+"xmax": "numeric",
+"ymin": "numeric",
+"ymax": "numeric" 
+},
+"chunk_order": [],
+"nest_order": [],
+"subset_order": [],
+"chunks": 1,
+"total": 1 
+} 
+},
+"selectors": {
+ "Cluster": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"chunks": "Cluster",
+"clickSelects": true,
+"selected": "376",
+"levels": [ "23", "77", "468", "12", "121", "117", "15", "488", "20", "132", "99", "96", "429", "5", "38", "11", "10", "169", "336", "338", "539", "8", "294", "486", "387", "608", "449", "209", "295", "51", "48", "143", "167", "529", "314", "233", "595", "113", "259", "556", "232", "406", "242", "517", "344", "65", "487", "580", "568", "40", "452", "493", "158", "75", "144", "369", "162", "16", "171", "53", "85", "265", "534", "31", "438", "315", "548", "213", "328", "271", "196", "473", "74", "502", "109", "356", "394", "618", "126", "4", "321", "49", "32", "50", "9", "375", "426", "276", "64", "389", "308", "192", "92", "275", "87", "585", "1", "173", "285", "421", "340", "588", "589", "455", "329", "520", "374", "508", "398", "200", "18", "154", "159", "76", "218", "272", "461", "453", "274", "256", "500", "566", "354", "292", "108", "498", "607", "341", "549", "402", "484", "518", "182", "225", "540", "179", "194", "591", "478", "592", "164", "254", "417", "206", "609", "103", "24", "106", "450", "251", "443", "153", "501", "250", "35", "525", "89", "156", "325", "52", "578", "532", "283", "419", "579", "104", "390", "207", "605", "418", "382", "621", "454", "330", "384", "100", "391", "324", "476", "571", "435", "451", "203", "323", "477", "70", "197", "249", "95", "366", "522", "480", "380", "515", "67", "404", "204", "334", "362", "145", "542", "353", "408", "160", "410", "230", "151", "178", "101", "39", "510", "168", "56", "339", "286", "535", "177", "567", "118", "305", "163", "359", "422", "442", "26", "307", "120", "536", "519", "300", "19", "327", "140", "221", "367", "122", "269", "439", "531", "304", "6", "386", "134", "550", "214", "604", "573", "219", "333", "41", "17", "55", "33", "223", "184", "220", "331", "395", "619", "516", "298", "586", "472", "342", "533", "411", "436", "43", "98", "614", "437", "469", "440", "228", "365", "195", "565", "208", "466", "432", "494", "346", "172", "377", "420", "465", "413", "22", "505", "205", "312", "434", "289", "620", "258", "135", "350", "119", "234", "44", "459", "21", "361", "577", "507", "616", "523", "485", "14", "25", "506", "148", "191", "202", "107", "615", "253", "72", "552", "238", "460", "61", "514", "260", "141", "499", "574", "504", "157", "91", "371", "551", "90", "174", "58", "187", "313", "147", "263", "543", "372", "576", "212", "456", "544", "570", "139", "393", "424", "373", "216", "447", "236", "94", "301", "297", "572", "142", "337", "45", "240", "137", "211", "569", "296", "491", "463", "299", "612", "60", "606", "281", "239", "59", "161", "445", "479", "273", "541", "559", "133", "335", "97", "467", "183", "352", "181", "617", "267", "370", "521", "581", "237", "28", "547", "293", "130", "495", "378", "489", "241", "385", "231", "457", "594", "564", "2", "546", "409", "481", "401", "444", "73", "36", "37", "155", "412", "57", "264", "47", "407", "69", "83", "433", "316", "244", "243", "245", "222", "105", "270", "224", "355", "414", "124", "193", "425", "317", "180", "474", "403", "441", "483", "368", "560", "287", "149", "170", "470", "357", "538", "348", "326", "509", "427", "279", "611", "284", "602", "462", "282", "593", "513", "319", "246", "599", "524", "332", "27", "430", "423", "176", "582", "318", "364", "554", "428", "226", "7", "601", "537", "198", "496", "201", "112", "278", "490", "396", "583", "116", "613", "82", "146", "526", "527", "555", "255", "30", "165", "497", "210", "290", "291", "610", "575", "166", "247", "596", "562", "280", "471", "150", "492", "545", "563", "458", "400", "405", "600", "557", "188", "558", "66", "84", "257", "347", "511", "584", "115", "530", "152", "114", "248", "262", "561", "268", "448", "587", "190", "235", "261", "415", "229", "379", "266", "399", "358", "81", "68", "34", "309", "475", "93", "503", "54", "512", "185", "363", "277", "215", "217", "381", "392", "388", "351", "322", "528", "129", "343", "345", "175", "446", "360", "186", "227", "111", "136", "71", "482", "3", "189", "128", "302", "349", "310", "138", "131", "102", "62", "79", "78", "63", "127", "383", "252", "110", "42", "598", "86", "29", "311", "306", "597", "464", "603", "80", "320", "397", "431", "123", "46", "590", "376", "13", "199", "288", "416", "303", "88", "125", "553" ],
+"update": [
+ "geom2_point_volcanoHeat",
+"geom4_polygon_genomeZoom",
+"geom6_path_genomeZoom",
+"geom7_text_genomeZoom",
+"geom9_point_clusterHeat",
+"geom11_point_volcanoZoom",
+"geom12_point_clusterZoom",
+"geom14_point_genomeSummary" 
+] 
+},
+"volcano_bin": {
+ "is.variable.value": false,
+"type": "single",
+"clickSelects": true,
+"showSelected": true,
+"chunks": "volcano_bin",
+"selected": "logFC=1 -log10(p)=20",
+"levels": [ "logFC=0 -log10(p)=0", "logFC=0.25 -log10(p)=0", "logFC=0.75 -log10(p)=5", "logFC=0.5 -log10(p)=5", "logFC=0.5 -log10(p)=0", "logFC=-0.25 -log10(p)=0", "logFC=-0.5 -log10(p)=0", "logFC=-1.25 -log10(p)=0", "logFC=-0.75 -log10(p)=0", "logFC=0.75 -log10(p)=0", "logFC=-1 -log10(p)=0", "logFC=-1.5 -log10(p)=0", "logFC=1 -log10(p)=0", "logFC=-2 -log10(p)=0", "logFC=1.25 -log10(p)=0", "logFC=1.5 -log10(p)=0", "logFC=1.75 -log10(p)=0", "logFC=-2.5 -log10(p)=0", "logFC=-1.75 -log10(p)=0", "logFC=2.75 -log10(p)=0", "logFC=-3 -log10(p)=0", "logFC=-3.5 -log10(p)=0", "logFC=2 -log10(p)=0", "logFC=-0.5 -log10(p)=5", "logFC=-2.75 -log10(p)=0", "logFC=-3.75 -log10(p)=0", "logFC=4 -log10(p)=0", "logFC=-2.25 -log10(p)=0", "logFC=3.25 -log10(p)=0", "logFC=-0.75 -log10(p)=5", "logFC=1.75 -log10(p)=5", "logFC=3.5 -log10(p)=0", "logFC=1.5 -log10(p)=5", "logFC=-3.5 -log10(p)=5", "logFC=-4 -log10(p)=0", "logFC=-4.75 -log10(p)=5", "logFC=3.75 -log10(p)=0", "logFC=2.25 -log10(p)=0", "logFC=2.5 -log10(p)=0", "logFC=-2 -log10(p)=5", "logFC=4.75 -log10(p)=5", "logFC=-1 -log10(p)=5", "logFC=-1.25 -log10(p)=5", "logFC=4.5 -log10(p)=5", "logFC=-0.25 -log10(p)=5", "logFC=4.25 -log10(p)=0", "logFC=-1.5 -log10(p)=5", "logFC=-1.75 -log10(p)=5", "logFC=-2.25 -log10(p)=5", "logFC=-2.75 -log10(p)=5", "logFC=3 -log10(p)=5", "logFC=-4.25 -log10(p)=0", "logFC=3 -log10(p)=0", "logFC=-1 -log10(p)=10", "logFC=1 -log10(p)=5", "logFC=3.75 -log10(p)=5", "logFC=1.25 -log10(p)=5", "logFC=2 -log10(p)=5", "logFC=0.25 -log10(p)=5", "logFC=-4.5 -log10(p)=0", "logFC=-5 -log10(p)=5", "logFC=-0.75 -log10(p)=10", "logFC=-3.25 -log10(p)=5", "logFC=-1.25 -log10(p)=15", "logFC=2.5 -log10(p)=5", "logFC=3.25 -log10(p)=5", "logFC=2.75 -log10(p)=5", "logFC=0.75 -log10(p)=10", "logFC=2.25 -log10(p)=5", "logFC=-1.25 -log10(p)=10", "logFC=-1.5 -log10(p)=10", "logFC=1 -log10(p)=10", "logFC=1.25 -log10(p)=10", "logFC=1 -log10(p)=15", "logFC=-2.5 -log10(p)=5", "logFC=4.5 -log10(p)=0", "logFC=-4.5 -log10(p)=5", "logFC=0.5 -log10(p)=10", "logFC=-1 -log10(p)=15", "logFC=-3 -log10(p)=5", "logFC=1 -log10(p)=20", "logFC=-0.5 -log10(p)=10" ],
+"update": [
+ "geom3_tile_volcanoHeat",
+"geom11_point_volcanoZoom" 
+] 
+},
+"round_regions": {
+ "is.variable.value": false,
+"type": "single",
+"showSelected": true,
+"chunks": "round_regions",
+"clickSelects": true,
+"selected": "5550,0",
+"levels": [ "5150,0", "5200,0", "5200,50", "5250,50", "5250,100", "5300,100", "5300,150", "5350,150", "5350,200", "5400,200", "5250,0", "5300,50", "5350,100", "5400,150", "5300,0", "5400,100", "5350,50", "5450,150", "5350,0", "5400,50", "5450,100", "5400,0", "5450,50", "5500,100", "5450,0", "5500,50", "5500,0", "5550,50", "5550,0", "5600,0" ],
+"update": [
+ "geom4_polygon_genomeZoom",
+"geom5_rect_genomeZoom",
+"geom6_path_genomeZoom",
+"geom7_text_genomeZoom",
+"geom15_tile_genomeSummary" 
+] 
+},
+"size_bin": {
+ "is.variable.value": false,
+"type": "single",
+"clickSelects": true,
+"showSelected": true,
+"selected": "log2(tiles)=2.50 log10(pixels)=3.50",
+"levels": [ "log2(tiles)=2.50 log10(pixels)=3.50", "log2(tiles)=2.75 log10(pixels)=3.50", "log2(tiles)=2.50 log10(pixels)=3.75", "log2(tiles)=2.25 log10(pixels)=3.50", "log2(tiles)=1.50 log10(pixels)=2.75", "log2(tiles)=0.00 log10(pixels)=1.25", "log2(tiles)=1.00 log10(pixels)=1.75", "log2(tiles)=1.00 log10(pixels)=3.00", "log2(tiles)=1.00 log10(pixels)=3.25", "log2(tiles)=1.50 log10(pixels)=3.00", "log2(tiles)=1.00 log10(pixels)=2.50", "log2(tiles)=2.75 log10(pixels)=3.75", "log2(tiles)=0.00 log10(pixels)=0.50", "log2(tiles)=1.00 log10(pixels)=2.75", "log2(tiles)=2.00 log10(pixels)=3.25", "log2(tiles)=2.00 log10(pixels)=3.00", "log2(tiles)=1.00 log10(pixels)=2.00", "log2(tiles)=3.50 log10(pixels)=4.25", "log2(tiles)=0.00 log10(pixels)=2.50", "log2(tiles)=0.00 log10(pixels)=2.25", "log2(tiles)=1.50 log10(pixels)=2.50", "log2(tiles)=1.00 log10(pixels)=2.25", "log2(tiles)=1.50 log10(pixels)=3.25", "log2(tiles)=0.00 log10(pixels)=1.50", "log2(tiles)=0.00 log10(pixels)=2.75", "log2(tiles)=1.50 log10(pixels)=1.75", "log2(tiles)=0.00 log10(pixels)=2.00", "log2(tiles)=0.00 log10(pixels)=1.75", "log2(tiles)=1.00 log10(pixels)=1.25", "log2(tiles)=0.00 log10(pixels)=0.75", "log2(tiles)=0.00 log10(pixels)=1.00", "log2(tiles)=2.00 log10(pixels)=2.75", "log2(tiles)=1.00 log10(pixels)=1.50", "log2(tiles)=2.00 log10(pixels)=2.25", "log2(tiles)=2.00 log10(pixels)=3.50", "log2(tiles)=0.00 log10(pixels)=0.25", "log2(tiles)=2.00 log10(pixels)=1.50", "log2(tiles)=2.00 log10(pixels)=1.75", "log2(tiles)=1.00 log10(pixels)=1.00", "log2(tiles)=1.50 log10(pixels)=2.00", "log2(tiles)=0.00 log10(pixels)=0.00", "log2(tiles)=1.00 log10(pixels)=0.50", "log2(tiles)=1.00 log10(pixels)=0.75", "log2(tiles)=1.50 log10(pixels)=2.25" ],
+"update": [
+ "geom10_tile_clusterHeat",
+"geom12_point_clusterZoom" 
+] 
+} 
+},
+"plots": {
+ "volcanoHeat": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "log10(pixels)": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "log10(pixels)",
+"class": "log10(pixels)",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "polygonfill": "#191919",
+"polygoncolour": "#BEBEBE",
+"polygonsize":        1,
+"polygonlinetype":        1,
+"label": "4" 
+},
+{
+ "polygonfill": "#4A4A4A",
+"polygoncolour": "#BEBEBE",
+"polygonsize":        1,
+"polygonlinetype":        1,
+"label": "3" 
+},
+{
+ "polygonfill": "#828282",
+"polygoncolour": "#BEBEBE",
+"polygonsize":        1,
+"polygonlinetype":        1,
+"label": "2" 
+},
+{
+ "polygonfill": "#BFBFBF",
+"polygoncolour": "#BEBEBE",
+"polygonsize":        1,
+"polygonlinetype":        1,
+"label": "1" 
+},
+{
+ "polygonfill": "#FFFFFF",
+"polygoncolour": "#BEBEBE",
+"polygonsize":        1,
+"polygonlinetype":        1,
+"label": "0" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+] 
+],
+"y": [
+ [
+        0,
+       5,
+      10,
+      15,
+      20 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+       -5,
+   -3.75,
+    -2.5,
+   -1.25,
+       0,
+    1.25,
+     2.5,
+    3.75,
+       5 
+] 
+],
+"y": [
+ [
+     -2.5,
+       0,
+     2.5,
+       5,
+     7.5,
+      10,
+    12.5,
+      15,
+    17.5,
+      20,
+    22.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+       -5,
+    -2.5,
+       0,
+     2.5,
+       5 
+],
+"xlab": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"xrange": [   -5.625,    5.375 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+       5,
+      10,
+      15,
+      20 
+],
+"ylab": [
+ "0",
+"5",
+"10",
+"15",
+"20" 
+],
+"yrange": [    -3.75,    23.75 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "round_logFC",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "round_neg.log10.p",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-5.0",
+"-2.5",
+"0.0",
+"2.5",
+"5.0" 
+],
+"ylabs": [
+ "0",
+"5",
+"10",
+"15",
+"20" 
+],
+"title": "Volcano plot summary",
+"title_size": "14.4pt",
+"options": {
+ "width":      300,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom1_tile_volcanoHeat",
+"geom2_point_volcanoHeat",
+"geom3_tile_volcanoHeat" 
+] 
+},
+"genomeZoom": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "TDP": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "TDP",
+"class": "TDP",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "polygonfill": "#CD1076",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.5,
+"polygonlinetype":        1,
+"polygonalpha":        1,
+"label": "1.00" 
+},
+{
+ "polygonfill": "#DF6396",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.5,
+"polygonlinetype":        1,
+"polygonalpha":        1,
+"label": "0.75" 
+},
+{
+ "polygonfill": "#EE99B8",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.5,
+"polygonlinetype":        1,
+"polygonalpha":        1,
+"label": "0.50" 
+},
+{
+ "polygonfill": "#F9CCDB",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.5,
+"polygonlinetype":        1,
+"polygonalpha":        1,
+"label": "0.25" 
+},
+{
+ "polygonfill": "#FFFFFF",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.5,
+"polygonlinetype":        1,
+"polygonalpha":        1,
+"label": "0.00" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      -40,
+     -30,
+     -20,
+     -10,
+       0 
+] 
+],
+"y": [
+ [
+        0,
+      20,
+      40 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+      -45,
+     -40,
+     -35,
+     -30,
+     -25,
+     -20,
+     -15,
+     -10,
+      -5,
+       0,
+       5 
+] 
+],
+"y": [
+ [
+      -10,
+       0,
+      10,
+      20,
+      30,
+      40,
+      50 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+      -40,
+     -30,
+     -20,
+     -10,
+       0 
+],
+"xlab": [
+ "-40",
+"-30",
+"-20",
+"-10",
+"0" 
+],
+"xrange": [  -47.995,    7.995 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+      20,
+      40 
+],
+"ylab": [
+ "0",
+"20",
+"40" 
+],
+"yrange": [ -13.0225,  53.4725 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "rel_corner_x",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "rel_corner_y",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-40",
+"-30",
+"-20",
+"-10",
+"0" 
+],
+"ylabs": [
+ "0",
+"20",
+"40" 
+],
+"title": "Genomic interaction zoom",
+"title_size": "14.4pt",
+"options": {
+ "width":      800,
+"height":      800 
+},
+"span": {
+ "rowspan":        3,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom4_polygon_genomeZoom",
+"geom5_rect_genomeZoom",
+"geom6_path_genomeZoom",
+"geom7_text_genomeZoom" 
+] 
+},
+"clusterHeat": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "log10(clusters)": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "log10(clusters)",
+"class": "log10(clusters)",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "polygonfill": "#161616",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "2.0" 
+},
+{
+ "polygonfill": "#484848",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1.5" 
+},
+{
+ "polygonfill": "#808080",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "1.0" 
+},
+{
+ "polygonfill": "#BEBEBE",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.5" 
+},
+{
+ "polygonfill": "#FFFFFF",
+"polygoncolour": "#BEBEBE",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.0" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+       1,
+       2,
+       3,
+       4 
+] 
+],
+"y": [
+ [
+        0,
+       1,
+       2,
+       3 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+        0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5,
+       4,
+     4.5 
+] 
+],
+"y": [
+ [
+        0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5,
+       3,
+     3.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+        0,
+       1,
+       2,
+       3,
+       4 
+],
+"xlab": [
+ "0",
+"1",
+"2",
+"3",
+"4" 
+],
+"xrange": [    -0.35,      4.6 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+       1,
+       2,
+       3 
+],
+"ylab": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"yrange": [  -0.3125,   3.8125 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "round.log10.pixels",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "round.log2.tiles",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "0",
+"1",
+"2",
+"3",
+"4" 
+],
+"ylabs": [
+ "0",
+"1",
+"2",
+"3" 
+],
+"title": "Cluster size summary",
+"title_size": "14.4pt",
+"options": {
+ "width":      300,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": true 
+},
+"geoms": [
+ "geom8_tile_clusterHeat",
+"geom9_point_clusterHeat",
+"geom10_tile_clusterHeat" 
+] 
+},
+"volcanoZoom": {
+ "panel_margin_lines":     0.27,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     -0.1,
+   -0.05,
+       0,
+    0.05,
+     0.1 
+] 
+],
+"y": [
+ [
+       -2,
+      -1,
+       0,
+       1,
+       2 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+   -0.125,
+    -0.1,
+  -0.075,
+   -0.05,
+  -0.025,
+       0,
+   0.025,
+    0.05,
+   0.075,
+     0.1,
+   0.125 
+] 
+],
+"y": [
+ [
+     -2.5,
+      -2,
+    -1.5,
+      -1,
+    -0.5,
+       0,
+     0.5,
+       1,
+     1.5,
+       2,
+     2.5 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+     -0.1,
+   -0.05,
+       0,
+    0.05,
+     0.1 
+],
+"xlab": [
+ "-0.10",
+"-0.05",
+"0.00",
+"0.05",
+"0.10" 
+],
+"xrange": [ -0.1374985, 0.1374992 ],
+"xline": false,
+"xticks": true,
+"y": [
+       -2,
+      -1,
+       0,
+       1,
+       2 
+],
+"ylab": [
+ "-2",
+"-1",
+"0",
+"1",
+"2" 
+],
+"yrange": [ -2.749036, 2.749875 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "relative_logFC",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "relative_neg.log10.p",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-0.10",
+"-0.05",
+"0.00",
+"0.05",
+"0.10" 
+],
+"ylabs": [
+ "-2",
+"-1",
+"0",
+"1",
+"2" 
+],
+"title": "Volcano plot zoom",
+"title_size": "14.4pt",
+"options": {
+ "width":      300,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom11_point_volcanoZoom" 
+] 
+},
+"clusterZoom": {
+ "panel_margin_lines":     0.27,
+"legend": {},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     -0.1,
+   -0.05,
+       0,
+    0.05,
+     0.1 
+] 
+],
+"y": [
+ [
+        0,
+      50,
+     100,
+     150 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+   -0.125,
+    -0.1,
+  -0.075,
+   -0.05,
+  -0.025,
+       0,
+   0.025,
+    0.05,
+   0.075,
+     0.1,
+   0.125 
+] 
+],
+"y": [
+ [
+        0,
+      25,
+      50,
+      75,
+     100,
+     125,
+     150 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+     -0.1,
+   -0.05,
+       0,
+    0.05,
+     0.1 
+],
+"xlab": [
+ "-0.10",
+"-0.05",
+"0.00",
+"0.05",
+"0.10" 
+],
+"xrange": [ -0.1357567, 0.1355829 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+      50,
+     100,
+     150 
+],
+"ylab": [
+ "0",
+"50",
+"100",
+"150" 
+],
+"yrange": [     -6.2,    152.2 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "rel.log10.pixels",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "rel_row",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "-0.10",
+"-0.05",
+"0.00",
+"0.05",
+"0.10" 
+],
+"ylabs": [
+ "0",
+"50",
+"100",
+"150" 
+],
+"title": "Cluster size zoom",
+"title_size": "14.4pt",
+"options": {
+ "width":      300,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": true 
+},
+"geoms": [
+ "geom12_point_clusterZoom" 
+] 
+},
+"genomeSummary": {
+ "panel_margin_lines":     0.27,
+"legend": {
+ "mean.logFC": {
+ "guide": "legend",
+"geoms": "polygon",
+"title": "mean.logFC",
+"class": "mean.logFC",
+"selector": null,
+"is_discrete": false,
+"legend_type": "fill",
+"text_size": "9.6pt",
+"title_size": "12pt",
+"entries": [
+ {
+ "polygonfill": "#9C92C9",
+"polygoncolour": "transparent",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.05" 
+},
+{
+ "polygonfill": "#FFFFFF",
+"polygoncolour": "transparent",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "0.00" 
+},
+{
+ "polygonfill": "#C48A84",
+"polygoncolour": "transparent",
+"polygonsize":      0.1,
+"polygonlinetype":        1,
+"label": "-0.05" 
+} 
+] 
+} 
+},
+"strips": {
+ "top": [
+ "" 
+],
+"right": [
+ "" 
+],
+"n": {
+ "top":        0,
+"right":        0 
+} 
+},
+"layout": {
+ "PANEL": [ 1 ],
+"ROW": [ 1 ],
+"COL": [ 1 ],
+"SCALE_X": [ 1 ],
+"SCALE_Y": [ 1 ],
+"AXIS_X": [ true ],
+"AXIS_Y": [ true ],
+"coord_fixed": [ false ],
+"width_proportion": [        1 ],
+"height_proportion": [        1 ] 
+},
+"panel_background": {
+ "fill": "#FFFFFF",
+"colour": "transparent",
+"size":      0.5,
+"linetype":        1 
+},
+"panel_border": {
+ "fill": "transparent",
+"colour": "#7F7F7F",
+"size":      0.5,
+"linetype":        1 
+},
+"grid_major": {
+ "colour": "#E5E5E5",
+"size":      0.2,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     5100,
+    5200,
+    5300,
+    5400,
+    5500,
+    5600 
+] 
+],
+"y": [
+ [
+        0,
+      50,
+     100,
+     150,
+     200,
+     250 
+] 
+] 
+} 
+},
+"grid_minor": {
+ "colour": "#FAFAFA",
+"size":      0.5,
+"linetype":        1,
+"lineend": "butt",
+"loc": {
+ "x": [
+ [
+     5100,
+    5150,
+    5200,
+    5250,
+    5300,
+    5350,
+    5400,
+    5450,
+    5500,
+    5550,
+    5600 
+] 
+],
+"y": [
+ [
+        0,
+      25,
+      50,
+      75,
+     100,
+     125,
+     150,
+     175,
+     200,
+     225,
+     250 
+] 
+] 
+} 
+},
+"axis1": {
+ "x": [
+     5100,
+    5200,
+    5300,
+    5400,
+    5500,
+    5600 
+],
+"xlab": [
+ "5100",
+"5200",
+"5300",
+"5400",
+"5500",
+"5600" 
+],
+"xrange": [     5080,     5630 ],
+"xline": false,
+"xticks": true,
+"y": [
+        0,
+      50,
+     100,
+     150,
+     200,
+     250 
+],
+"ylab": [
+ "0",
+"50",
+"100",
+"150",
+"200",
+"250" 
+],
+"yrange": [    -13.5,    261.5 ],
+"yline": false,
+"yticks": true 
+},
+"xtitle": "Genomic bin",
+"strip_text_xsize": "12pt",
+"xsize": "12pt",
+"xangle":        0,
+"xanchor": "middle",
+"ytitle": "Interaction distance",
+"strip_text_ysize": "12pt",
+"ysize": "12pt",
+"yangle":        0,
+"yanchor": "end",
+"xlabs": [
+ "5100",
+"5200",
+"5300",
+"5400",
+"5500",
+"5600" 
+],
+"ylabs": [
+ "0",
+"50",
+"100",
+"150",
+"200",
+"250" 
+],
+"title": "Genomic interaction summary",
+"title_size": "14.4pt",
+"options": {
+ "width":      300,
+"height":      300 
+},
+"span": {
+ "rowspan": null,
+"colspan": null,
+"last_in_row": null 
+},
+"geoms": [
+ "geom13_tile_genomeSummary",
+"geom14_point_genomeSummary",
+"geom15_tile_genomeSummary" 
+] 
+} 
+},
+"source": "https://github.com/eoojj/hicream-viz/export_viz_hicream.R",
+"title": "Visualization of hicream results for chr17 at 200kb resolution" 
+}
